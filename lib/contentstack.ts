@@ -92,7 +92,7 @@ class MockQuery {
   }
 
   async find() {
-    let data = this.contentType === "blog" ? BLOGS : AUTHORS;
+    let data: any[] = this.contentType === "blog" ? BLOGS : AUTHORS;
     
     for (const [key, value] of Object.entries(this.filters)) {
       data = data.filter((item: any) => {
